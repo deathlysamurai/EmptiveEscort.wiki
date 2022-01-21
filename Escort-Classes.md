@@ -8,6 +8,7 @@ Available for future customization, nothing additional currently implemented
 ### EscortBP
 _Paper Character_
 Currently finds first waypoint in hierarchy and moves using Simple Move to Actor towards it
+
 TODO:
 * Ability to select the waypoint from all possible options (nearest, farthest, priority queue, etc)
 * Health and taking damage
@@ -16,6 +17,7 @@ TODO:
 ### WaypointBP
 _Actor_
 Currently is hand placed in the level. Applies a material for when it's "active" or "disabled"
+
 TODO:
 * Randomized placement (Optional)
 * Hooks for UI/Game state to latch onto
