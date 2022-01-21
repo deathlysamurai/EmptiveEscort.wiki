@@ -3,10 +3,12 @@ The object(s) that the player will need to protect. Can move on its own to waypo
 
 ### EscortControllerBP
 _AI Controller_
+
 Available for future customization, nothing additional currently implemented
 
 ### EscortBP
 _Paper Character_
+
 Currently finds first waypoint in hierarchy and moves using Simple Move to Actor towards it
 
 TODO:
@@ -16,6 +18,7 @@ TODO:
 
 ### WaypointBP
 _Actor_
+
 Currently is hand placed in the level. Applies a material for when it's "active" or "disabled"
 
 TODO:
