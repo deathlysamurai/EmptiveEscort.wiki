@@ -6,7 +6,7 @@ All hurtboxes have 2 customizable functions, "Secondary Effects" and "Final Coll
 
 All hurtboxes will decrease the PiercingRemaining integer by 1 on collision. At -1 will destroy self.
 
-### AttachedParentHurtbox
+### StationaryParentHurtbox
 
 Will not move at all when spawned.
 
