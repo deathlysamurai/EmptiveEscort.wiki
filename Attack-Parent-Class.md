@@ -38,7 +38,15 @@ EnergyRechargeSpeed: If the attack is an energy attack, this modifies the speed 
 
 
 ## Templates
+These can be copied/pasted to be used as a reference for new attacks.
 
+### GenericProjectileAttackHold
+Uses ammo and has hold attack enabled.
+### GenericProjectileAttack
+Uses ammo and has hold attack disabled.
+### GenericEnergyProjectileAttackHold
+Uses energy and has hold attack enabled.
 ### GenericEnergyProjectileAttack
+Uses energy and has hold attack disabled.
 
 
