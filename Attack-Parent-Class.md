@@ -37,4 +37,8 @@ HoldtoAttackEnabled: If true, allows you to continually attack by holding the at
 EnergyRechargeSpeed: If the attack is an energy attack, this modifies the speed that the energy resource replenishes.
 
 
+## Templates
+
+### GenericEnergyProjectileAttack
+
 
