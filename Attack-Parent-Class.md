@@ -3,6 +3,12 @@ Gets stats from the WeaponData data table.
 
 By default is uses the "ammo" type resource. Its child, EnergyAttackParentClass uses the "energy" type resource.
 
+Override the "Attack" function to define what the attack does.
+
+Should cast the owner of the attack to pawn, allowing the attack to be used by the player or enemies.
+
+When spawning hurtboxes; set the Z Spawn Transform to 10 and attach the following - Damage, ProjectileSpeed, Direction, PiercingRemaining, Duration, and Instigator
+
  ### Variables
 AttackName: The unique identifier used in the data table.
 
@@ -30,10 +36,5 @@ HoldtoAttackEnabled: If true, allows you to continually attack by holding the at
 
 EnergyRechargeSpeed: If the attack is an energy attack, this modifies the speed that the energy resource replenishes.
 
-Override the "Attack" function to define what the attack does.
-
-Should cast the owner of the attack to pawn, allowing the attack to be used by the player or enemies.
-
-When spawning hurtboxes; set the Z Spawn Transform to 10 and attach the following - Damage, ProjectileSpeed, Direction, PiercingRemaining, Duration, and Instigator
 
 
