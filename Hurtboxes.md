@@ -17,6 +17,7 @@ Will move in a straight line based on the Direction variable at the speed of the
 ### AttachedParentHurbox
 
 Will constantly update to be at the same location as the instigator.
+Will constantly update to face the same direction as the instigator.
 
 ### ExplosiveProjectileParentHurtbox
 
