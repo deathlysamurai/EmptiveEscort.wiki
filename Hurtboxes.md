@@ -10,11 +10,11 @@ All hurtboxes will decrease the PiercingRemaining integer by 1 on collision. At 
 
 Will not move at all when spawned.
 
-### ProjectileParentHurbox
+### ProjectileParentHurtbox
 
 Will move in a straight line based on the Direction variable at the speed of the ProjectileSpeed.
 
-### AttachedParentHurbox
+### AttachedParentHurtbox
 
 Will constantly update to be at the same location as the instigator.
 
