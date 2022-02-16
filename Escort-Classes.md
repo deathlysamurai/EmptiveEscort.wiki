@@ -16,12 +16,3 @@ TODO:
 * Health and taking damage
 * Adjust collision rules to match with other objects (should overlap with waypoints, but hit other actors)
 
-### WaypointBP
-_Actor_
-
-Currently is hand placed in the level. Applies a material for when it's "active" or "disabled"
-
-TODO:
-* Randomized placement (Optional)
-* Hooks for UI/Game state to latch onto
-* Further implement the disabled state
