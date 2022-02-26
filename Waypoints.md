@@ -15,3 +15,5 @@ If an actor has this, they can receive info from the waypoints or radio.
 Current variables:
 - WaypointBase Actor
 - Active Boolean
+
+## Spawning
