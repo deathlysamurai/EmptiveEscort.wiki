@@ -7,8 +7,9 @@ An overview of stylistic and systemic choices relating to art asset implementati
 ### Sprite and Flipbook
 
 Scaling: 5 in both X and Z
-Collision:
+Collision: 
 Material: DefaultLitSpriteMaterial
+Position: -80 in Z on capsule collider
 
 ### Asset Creation
 
