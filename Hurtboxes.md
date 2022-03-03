@@ -2,7 +2,7 @@ All hurtboxes should have "Destructible" collision and ignore other "Destructibl
 
 All hurtboxes have 2 customizable functions, "Secondary Effects" and "Final Collision Trigger"
 - Secondary Effects: Triggered immediately before damage.
-- Final Collision Trigger: Triggered immediately before it would be destroyed by either PiercingRemaining reaching -1 or it's its Duration running out.
+- Final Collision Trigger: Triggered immediately before it would be destroyed by either PiercingRemaining reaching -1 or its Duration running out.
 
 All hurtboxes will decrease the PiercingRemaining integer by 1 on collision. At -1 will destroy self.
 
