@@ -22,7 +22,7 @@ Variables:
 * DisabledMaterial: Material used when Active = False
 * Radio: object reference to the WaypointRadio that signals will be sent to
 
-## BPI_WaypointReceiver
+### BPI_WaypointReceiver
 _Interface_
 
 If an actor has this, they can receive info from the waypoints or Radio.
@@ -30,9 +30,17 @@ Current variables:
 - WaypointBase Actor
 - Active Boolean
 
-## BP_WaypointRadio
+### BP_WaypointRadio
 _Actor_
 
 The central message carrier for all active waypoints and receivers. Only one of these should be included in a level, and one is required for waypoints to function as intended.
 Variables:
-- 
+Private
+- WaypointArray
+- RadioListeners
+- ActiveWaypointCount
+Public
+- Waypoint Spawn Limit - The number of waypoints that the Radio will attempt to spawn each round. It's an upper limit, as some waypoints might be destroyed depending on collision handling settings.
+- ZoneArray - The set of zones that the Radio will pull from when deciding where to spawn waypoints.
+- SingleZoneSpawn - "True" indicates that the waypoints should all spawn in the same zone each round. "False" will set the zone to be randomized between each individual waypoint spawn.
+- CollisionHandlingOverride - Set what type of collision handling to use. For testing purposes, can be easily removed in future.
