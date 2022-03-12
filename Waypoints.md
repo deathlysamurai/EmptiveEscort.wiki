@@ -1,3 +1,17 @@
+## TODO:
+* Re-examine the receiver interface function(s) for a mission based approach
+* Refactor WaypointBase with mission based children and new approach in mind
+* Adjust Radio to suit the above
+* Implement any new signaling logic for mission progress and hud updating
+
+***
+
+
+### Current Waypoint Flow (03-11-22)
+* WaypointRadio builds an array of all actors with WaypointReceivers attached, and checks for or spawns new Waypoints.
+* When a waypoint is cleared, it signals Radio via the Receiver interface. Radio then signals the relevant actors and updates it's internal data as needed.
+* When all waypoints are cleared, Radio creates new ones based on a spawn and zone variables.
+
 ### BP_WaypointBase
 _Actor_
 
@@ -11,9 +25,14 @@ Variables:
 ## BPI_WaypointReceiver
 _Interface_
 
-If an actor has this, they can receive info from the waypoints or radio.
+If an actor has this, they can receive info from the waypoints or Radio.
 Current variables:
 - WaypointBase Actor
 - Active Boolean
 
-## Spawning
+## BP_WaypointRadio
+_Actor_
+
+The central message carrier for all active waypoints and receivers. Only one of these should be included in a level, and one is required for waypoints to function as intended.
+Variables:
+- 
