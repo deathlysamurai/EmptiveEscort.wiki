@@ -1,5 +1,6 @@
 TODO:
-- Map size and adjustments need to be variables
+- Map size and adjustments need to be reformatted into variables
+- Add a way to set consistent variables (e.g. all widgets needing map size for math get the same size) on different maps, and for the map widgets to fetch them
 - Custom rendering of map texture
 
 ## Map functionality
