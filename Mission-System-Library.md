@@ -2,7 +2,7 @@
 This blueprint function library contains methods for using Mission data tables and extracting their details.
 
 ### Create Random Mission
-_not implemented_
+Given a list of possible zones, this will assign random numbers to a new FMission and output it.
 
 ### New Mission
 Given a data table and threat level, find a random mission.
