@@ -1,0 +1,24 @@
+## BPFL_MissionSystem
+This blueprint function library contains methods for using Mission data tables and extracting their details.
+
+### Create Random Mission
+_not implemented_
+
+### New Mission
+Given a data table and threat level, find a random mission.
+
+**Input**
+- MissionTable - Data Table (Must use FMission struct or it could break)
+- ThreatLevel - Float
+
+**Output**
+- Mission - FMission, a struct with all the mission info
+
+### Sanitize Mission Data
+Given an FMission struct, this clamps the min/max variables and prevents the max from being smaller than the min. Used internally to try an prevent errors if data is invalid.
+
+### Get Waypoint Spawns
+Given an FMission, output the relevant data and choose a random amount of waypoints to spawn, using the min/max.
+
+### Get Mission Details
+Given an FMission struct, this will extract all information in a ready to use way. Meant to prevent having to write specific data extraction every time.
