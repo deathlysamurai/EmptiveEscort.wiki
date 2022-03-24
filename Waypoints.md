@@ -2,6 +2,23 @@
 _Actor_
 
 The central message carrier for all active waypoints and receivers. Only one of these should be included in a level, and one is required for waypoints to function as intended.
+
+Functions:
+> Radio
+> - 
+> - 
+> - 
+> 
+> Mission
+> - 
+> - 
+> - 
+> 
+> Waypoint
+> - 
+> - 
+> - 
+
 Variables:
 > Radio
 > - WaypointArray - All waypoints used for the current mission. When they update their status, it will be pinged out to all listeners.
