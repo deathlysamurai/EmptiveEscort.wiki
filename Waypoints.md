@@ -1,12 +1,3 @@
-## TODO:
-* Re-examine the receiver interface function(s) for a mission based approach
-* Refactor WaypointBase with mission based children and new approach in mind
-* Adjust Radio to suit the above
-* Implement any new signaling logic for mission progress and hud updating
-
-***
-
-
 ### Current Waypoint Flow (03-11-22)
 * WaypointRadio builds an array of all actors with WaypointReceivers attached, and checks for or spawns new Waypoints.
 * When a waypoint is cleared, it signals Radio via the Receiver interface. Radio then signals the relevant actors and updates it's internal data as needed.
@@ -30,17 +21,19 @@ Current variables:
 - WaypointBase Actor
 - Active Boolean
 
-### BP_WaypointRadio
+## BP_WaypointRadio
 _Actor_
 
 The central message carrier for all active waypoints and receivers. Only one of these should be included in a level, and one is required for waypoints to function as intended.
 Variables:
-Private
-- WaypointArray
-- RadioListeners
-- ActiveWaypointCount
-Public
-- Waypoint Spawn Limit - The number of waypoints that the Radio will attempt to spawn each round. It's an upper limit, as some waypoints might be destroyed depending on collision handling settings.
-- ZoneArray - The set of zones that the Radio will pull from when deciding where to spawn waypoints.
-- SingleZoneSpawn - "True" indicates that the waypoints should all spawn in the same zone each round. "False" will set the zone to be randomized between each individual waypoint spawn.
-- CollisionHandlingOverride - Set what type of collision handling to use. For testing purposes, can be easily removed in future.
+> Radio
+> - WaypointArray - All waypoints used for the current mission. When they update their status, it will be pinged out to all listeners.
+> - RadioListeners - Array of all actors with "BPI_WaypointReceiver" implemented, built at BeginPlay. Actors can opt in later by calling "TuneIn" function.
+> - ActiveWaypointCount
+> Mission
+> - MissionTables - *Public* A data table of FMission structs that contain all missions this Radio will use.
+> - CurrentMission - An FMission struct of the current mission that the Radio is using to spawn waypoints.
+> - Phase - An enum of EPhase that is used to announce the game state.
+> Other
+> - ReturnLocation - *Public* A vector set to the location where you want the escort to return to between missions.
+> - ZoneMap - The set of zones that the Radio will pull from when deciding where to spawn waypoints. Index is an integer. This is built at BeginPlay
