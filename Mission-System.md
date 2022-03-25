@@ -2,7 +2,7 @@
 ## FMission
 The struct that powers it all. Used in variables where you need a singular mission to be passed around or parsed. Used in Data Tables for making lists of possible missions.
 
-## BPFL_MissionSystem
+## [BPFL_MissionSystem](../Mission-System-Library)
 The function library used for interacting with mission data tables and structs.
 
 # Implementation
