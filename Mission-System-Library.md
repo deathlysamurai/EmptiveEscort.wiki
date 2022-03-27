@@ -23,5 +23,16 @@ Given an FMission struct, this clamps the min/max variables and prevents the max
 ### Get Waypoint Spawns
 Given an FMission, output the relevant data and choose a random amount of waypoints to spawn, using the min/max.
 
+### Generate Reward Weapon
+Uses a random number to pick a weapon from different tiers.
+
+> **Input**
+> - Threat - _Float_ The current threat level. Added to the random number equation.
+> - InvalidWeaponName - _Name Array_ An array of all the weapons you wish to exclude, such as if the player already has them.
+
+> **Output**
+> - WeaponData - _Weapon Data Struct_ The struct with all the weapon data, essentially a row from the table.
+> - WeaponRewarded - _Boolean_ True if a weapon was rewarded, False if no weapon is rewarded.
+
 ### TODO
 - Function that determines adjacent zones.
