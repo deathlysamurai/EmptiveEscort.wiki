@@ -34,6 +34,9 @@ Variables:
 > - ReturnLocation - *Public* A vector set to the location where you want the escort to return to between missions.
 > - ZoneMap - The set of zones that the Radio will pull from when deciding where to spawn waypoints. Index is an integer. This is built at BeginPlay
 
+TODO:
+- Optimization: Have all actors tune in, with booleans for what types of updates they want to receive. Build separate arrays for each. Theory: One less "get all actors" call, fewer "for" loops
+
 ### BP_Waypoint
 _Actor_
 
